@@ -2,6 +2,8 @@
 
 An AI-powered support ticket system for an online course platform. Student emails become tickets that the AI classifies and summarizes. When the knowledge base fully answers a question, the AI replies on its own; everything else goes to agents, who answer from a dashboard.
 
+![Helpdesk demo](docs/demo.gif)
+
 ## Tools and frameworks
 
 **Frontend**
